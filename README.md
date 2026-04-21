@@ -1,7 +1,7 @@
-#buah yang membuahi
+# buah yang membuahi
 
 
 
-#kedalaman suatu arah
+# kedalaman suatu arah
 
 
